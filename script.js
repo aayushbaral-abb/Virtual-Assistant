@@ -73,7 +73,7 @@ function speakThis(message) {
     }
 
     else if(message.includes('who made you')) {
-        const finalText = "Jugal Team Members and Mrs Aayush Baral made me";
+        const finalText = "Jugal Team Members and Mr Aayush Baral made me";
         speech.text = finalText;
     }
 
@@ -100,6 +100,11 @@ function speakThis(message) {
      else if(message.includes('open your calculator')) {
         window.open("https://aayushbaral-abb.github.io/Calculator/", "_blank");
         const finalText = "Opening calculator";
+        speech.text = finalText;
+    }
+         else if(message.includes('open Jugal AI')) {
+        window.open("https://aayushbaral-abb.github.io/Jugal-AI/", "_blank");
+        const finalText = "Opening Jugal AI of Jugal team";
         speech.text = finalText;
     }
 
@@ -168,3 +173,4 @@ function speakThis(message) {
 
     window.speechSynthesis.speak(speech);
 }
+
