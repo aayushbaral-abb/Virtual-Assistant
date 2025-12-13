@@ -108,6 +108,12 @@ function speakThis(message) {
         speech.text = finalText;
     }
 
+             else if(message.includes('open your ai')) {
+        window.open("https://aayushbaral-abb.github.io/Jugal-AI/", "_blank");
+        const finalText = "Opening Jugal AI";
+        speech.text = finalText;
+    }
+
      else if(message.includes('open chat gpt')) {
         window.open("https://chatgpt.com/", "_blank");
         const finalText = "Opening ChatGPT";
@@ -173,6 +179,7 @@ function speakThis(message) {
 
     window.speechSynthesis.speak(speech);
 }
+
 
 
 
