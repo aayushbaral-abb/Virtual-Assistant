@@ -102,9 +102,9 @@ function speakThis(message) {
         const finalText = "Opening calculator";
         speech.text = finalText;
     }
-         else if(message.includes('open your ai')) {
+         else if(message.includes('open your AI')) {
         window.open("https://aayushbaral-abb.github.io/Jugal-AI/", "_blank");
-        const finalText = "Opening Jugal AI of Jugal team";
+        const finalText = "Opening Jugal AI";
         speech.text = finalText;
     }
 
@@ -173,6 +173,7 @@ function speakThis(message) {
 
     window.speechSynthesis.speak(speech);
 }
+
 
 
 
