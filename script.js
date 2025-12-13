@@ -97,20 +97,15 @@ function speakThis(message) {
         speech.text = finalText;
     }
 
-     else if(message.includes('open your calculator')) {
-        window.open("https://aayushbaral-abb.github.io/Calculator/", "_blank");
-        const finalText = "Opening calculator";
-        speech.text = finalText;
-    }
-         else if(message.includes('open your AI')) {
-        window.open("https://aayushbaral-abb.github.io/Jugal-AI/", "_blank");
+    else if(message.includes('open your ai') || message.includes('open your AI')) {
+        window.open("https://aayushbaral-abb.github.io/Jugal-AI", "_blank");
         const finalText = "Opening Jugal AI";
         speech.text = finalText;
     }
 
-             else if(message.includes('open your ai')) {
-        window.open("https://aayushbaral-abb.github.io/Jugal-AI/", "_blank");
-        const finalText = "Opening Jugal AI";
+     else if(message.includes('open your calculator')) {
+        window.open("https://aayushbaral-abb.github.io/Calculator/", "_blank");
+        const finalText = "Opening calculator";
         speech.text = finalText;
     }
 
