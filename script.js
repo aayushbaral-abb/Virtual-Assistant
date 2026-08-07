@@ -73,7 +73,7 @@ function speakThis(message) {
     }
 
     else if(message.includes('who made you')) {
-        const finalText = "Jugal Team Members and Mr Aayush Baral made me";
+        const finalText = "Jugal Team Members made me";
         speech.text = finalText;
     }
 
